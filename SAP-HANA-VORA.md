@@ -4,4 +4,4 @@ SAP HANA Vora is in memory query engine which plugs into the Apache spark execut
 
 Process big data in memory with enterprise application data for powerful contextual understanding to enable precise decisions democratize data access and simplify big data ownership and uncovered critical business oriented insights at the speed of though to outperform their competitors.
 
-for more information click here <a href>"http://saphanavorainfo.com"</a>
+for more information click here <a href>http://saphanavorainfo.com</a>
